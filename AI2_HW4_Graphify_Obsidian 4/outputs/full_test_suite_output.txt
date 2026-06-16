@@ -1,0 +1,142 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.11.0, pytest-9.0.3, pluggy-1.6.0 -- /Library/Frameworks/Python.framework/Versions/3.11/bin/python3
+cachedir: .pytest_cache
+rootdir: /Users/edwardhaddad/Downloads/AI2_HW4_Graphify_Obsidian
+collecting ... collected 72 items
+
+tests/test_fix.py::TestMutableDefaultArgFix::test_foo_first_call_returns_single_baz PASSED [  1%]
+tests/test_fix.py::TestMutableDefaultArgFix::test_foo_second_call_still_returns_single_baz PASSED [  2%]
+tests/test_fix.py::TestMutableDefaultArgFix::test_foo_called_multiple_times_always_returns_single_baz PASSED [  4%]
+tests/test_fix.py::TestMutableDefaultArgFix::test_foo_with_explicit_arg_still_works PASSED [  5%]
+tests/test_fix.py::TestMutableDefaultArgFix::test_foo_calls_are_independent PASSED [  6%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_readme_exists PASSED [  8%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_requirements_txt_exists PASSED [  9%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_env_example_exists PASSED [ 11%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_gitignore_exists PASSED [ 12%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_original_repo_foobar_exists PASSED [ 13%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_fixed_repo_foobar_exists PASSED [ 15%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_patches_fix_diff_exists PASSED [ 16%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_graph_json_exists PASSED [ 18%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_graph_report_exists PASSED [ 19%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_graph_summary_exists PASSED [ 20%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_graph_html_exists PASSED [ 22%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_obsidian_index_exists PASSED [ 23%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_obsidian_hot_exists PASSED [ 25%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_obsidian_architecture_exists PASSED [ 26%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_obsidian_oop_map_exists PASSED [ 27%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_obsidian_bug_investigation_exists PASSED [ 29%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_obsidian_root_cause_exists PASSED [ 30%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_obsidian_fix_report_exists PASSED [ 31%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_obsidian_graph_reading_notes_exists PASSED [ 33%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_obsidian_token_efficiency_exists PASSED [ 34%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_architecture_diagram_exists PASSED [ 36%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_oop_diagram_exists PASSED [ 37%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_graph_path_diagram_exists PASSED [ 38%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_report_requirements_checklist_exists PASSED [ 40%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_report_repository_selection_exists PASSED [ 41%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_report_bug_report_exists PASSED [ 43%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_report_root_cause_exists PASSED [ 44%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_report_fix_report_exists PASSED [ 45%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_report_before_after_exists PASSED [ 47%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_report_graph_analysis_exists PASSED [ 48%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_report_token_efficiency_exists PASSED [ 50%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_report_agent_run_log_exists PASSED [ 51%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_before_test_output_exists PASSED [ 52%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_after_test_output_exists PASSED [ 54%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_token_report_json_exists PASSED [ 55%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_src_graph_reader_exists PASSED [ 56%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_src_diagrams_exists PASSED [ 58%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_src_agent_workflow_exists PASSED [ 59%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_src_validator_exists PASSED [ 61%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_src_token_counter_exists PASSED [ 62%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_src_bug_analyzer_exists PASSED [ 63%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_src_patcher_exists PASSED [ 65%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_tests_reproduction_exists PASSED [ 66%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_tests_fix_exists PASSED [ 68%]
+tests/test_project_structure.py::TestRequiredFilesExist::test_screenshots_readme_exists PASSED [ 69%]
+tests/test_project_structure.py::TestSecurityChecks::test_no_env_file PASSED [ 70%]
+tests/test_project_structure.py::TestSecurityChecks::test_no_api_keys_in_source PASSED [ 72%]
+tests/test_project_structure.py::TestSecurityChecks::test_gitignore_excludes_env PASSED [ 73%]
+tests/test_project_structure.py::TestGraphJsonValidity::test_graph_has_nodes PASSED [ 75%]
+tests/test_project_structure.py::TestGraphJsonValidity::test_graph_has_edges PASSED [ 76%]
+tests/test_project_structure.py::TestGraphJsonValidity::test_graph_flags_mutable_default PASSED [ 77%]
+tests/test_project_structure.py::TestGraphJsonValidity::test_graph_has_extracted_edges PASSED [ 79%]
+tests/test_project_structure.py::TestGraphJsonValidity::test_graph_edge_confidence_values PASSED [ 80%]
+tests/test_project_structure.py::TestFixCorrectness::test_fixed_removes_mutable_default PASSED [ 81%]
+tests/test_project_structure.py::TestFixCorrectness::test_fixed_uses_none_default PASSED [ 83%]
+tests/test_project_structure.py::TestFixCorrectness::test_fixed_has_none_guard PASSED [ 84%]
+tests/test_project_structure.py::TestFixCorrectness::test_original_still_has_bug PASSED [ 86%]
+tests/test_project_structure.py::TestTestOutputs::test_before_output_shows_failures PASSED [ 87%]
+tests/test_project_structure.py::TestTestOutputs::test_after_output_shows_all_passed PASSED [ 88%]
+tests/test_project_structure.py::TestTestOutputs::test_token_report_json_valid PASSED [ 90%]
+tests/test_project_structure.py::TestObsidianVault::test_index_has_wikilinks PASSED [ 91%]
+tests/test_project_structure.py::TestObsidianVault::test_hot_page_references_foobar PASSED [ 93%]
+tests/test_project_structure.py::TestObsidianVault::test_root_cause_page_explains_mechanism PASSED [ 94%]
+tests/test_reproduction.py::TestMutableDefaultArgBug::test_foo_first_call_returns_single_baz PASSED [ 95%]
+tests/test_reproduction.py::TestMutableDefaultArgBug::test_foo_second_call_still_returns_single_baz FAILED [ 97%]
+tests/test_reproduction.py::TestMutableDefaultArgBug::test_foo_called_multiple_times_always_returns_single_baz FAILED [ 98%]
+tests/test_reproduction.py::TestMutableDefaultArgBug::test_foo_with_explicit_arg_is_not_affected PASSED [100%]
+
+=================================== FAILURES ===================================
+____ TestMutableDefaultArgBug.test_foo_second_call_still_returns_single_baz ____
+
+self = <test_reproduction.TestMutableDefaultArgBug object at 0x1028c2b90>
+
+    def test_foo_second_call_still_returns_single_baz(self):
+        """
+        Second call to foo() should return ['baz'].
+        THIS TEST FAILS with the buggy code because the mutable default
+        accumulates: foo() returns ['baz', 'baz'] on the second call.
+        """
+        foo = get_fresh_foo()
+        foo()  # First call — contaminates the shared default list
+        result = foo()  # Second call — gets accumulated list
+>       assert result == ["baz"], (
+            f"Expected ['baz'] on second call but got {result}. "
+            "This is the mutable default argument bug: "
+            "the list default is shared across all calls."
+        )
+E       AssertionError: Expected ['baz'] on second call but got ['baz', 'baz']. This is the mutable default argument bug: the list default is shared across all calls.
+E       assert ['baz', 'baz'] == ['baz']
+E         
+E         Left contains one more item: 'baz'
+E         
+E         Full diff:
+E           [
+E               'baz',
+E         +     'baz',
+E           ]
+
+tests/test_reproduction.py:47: AssertionError
+_ TestMutableDefaultArgBug.test_foo_called_multiple_times_always_returns_single_baz _
+
+self = <test_reproduction.TestMutableDefaultArgBug object at 0x1028c2ed0>
+
+    def test_foo_called_multiple_times_always_returns_single_baz(self):
+        """
+        Three successive calls should each return ['baz'].
+        THIS TEST FAILS with the buggy code.
+        """
+        foo = get_fresh_foo()
+        for call_num in range(1, 4):
+            result = foo()
+>           assert result == ["baz"], (
+                f"Call #{call_num}: Expected ['baz'] but got {result}. "
+                f"Mutable default accumulates across calls."
+            )
+E           AssertionError: Call #2: Expected ['baz'] but got ['baz', 'baz']. Mutable default accumulates across calls.
+E           assert ['baz', 'baz'] == ['baz']
+E             
+E             Left contains one more item: 'baz'
+E             
+E             Full diff:
+E               [
+E                   'baz',
+E             +     'baz',
+E               ]
+
+tests/test_reproduction.py:61: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_reproduction.py::TestMutableDefaultArgBug::test_foo_second_call_still_returns_single_baz
+FAILED tests/test_reproduction.py::TestMutableDefaultArgBug::test_foo_called_multiple_times_always_returns_single_baz
+========================= 2 failed, 70 passed in 0.07s =========================

@@ -1,0 +1,298 @@
+{
+  "meta": {
+    "tool": "local-graphify-compatible-ast-extractor",
+    "tool_version": "1.0.0",
+    "note": "Official Grphify was not available. This is a transparent local replacement using Python ast module.",
+    "repo_path": "/Users/edwardhaddad/Downloads/AI2_HW4_Graphify_Obsidian/original_repo",
+    "python_files_scanned": 5,
+    "node_count": 16,
+    "edge_count": 16
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "key": "file:main.py",
+      "type": "file",
+      "label": "main.py",
+      "metadata": {
+        "module": "main",
+        "parse_error": null
+      }
+    },
+    {
+      "id": 1,
+      "key": "module:main",
+      "type": "module",
+      "label": "main",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "key": "file:snippets/__init__.py",
+      "type": "file",
+      "label": "snippets/__init__.py",
+      "metadata": {
+        "module": "snippets.__init__",
+        "parse_error": null
+      }
+    },
+    {
+      "id": 3,
+      "key": "module:snippets.__init__",
+      "type": "module",
+      "label": "snippets.__init__",
+      "metadata": {}
+    },
+    {
+      "id": 4,
+      "key": "file:snippets/foobar.py",
+      "type": "file",
+      "label": "snippets/foobar.py",
+      "metadata": {
+        "module": "snippets.foobar",
+        "parse_error": null
+      }
+    },
+    {
+      "id": 5,
+      "key": "module:snippets.foobar",
+      "type": "module",
+      "label": "snippets.foobar",
+      "metadata": {}
+    },
+    {
+      "id": 6,
+      "key": "func:snippets.foobar.foo",
+      "type": "function",
+      "label": "foo",
+      "metadata": {
+        "file": "snippets/foobar.py",
+        "line": 8,
+        "args": [
+          "bar"
+        ],
+        "has_mutable_default": true
+      }
+    },
+    {
+      "id": 7,
+      "key": "func_ref:append",
+      "type": "function_ref",
+      "label": "append",
+      "metadata": {}
+    },
+    {
+      "id": 8,
+      "key": "file:snippets/io.py",
+      "type": "file",
+      "label": "snippets/io.py",
+      "metadata": {
+        "module": "snippets.io",
+        "parse_error": "invalid syntax (io.py, line 18)"
+      }
+    },
+    {
+      "id": 9,
+      "key": "module:snippets.io",
+      "type": "module",
+      "label": "snippets.io",
+      "metadata": {}
+    },
+    {
+      "id": 10,
+      "key": "file:snippets/loop.py",
+      "type": "file",
+      "label": "snippets/loop.py",
+      "metadata": {
+        "module": "snippets.loop",
+        "parse_error": null
+      }
+    },
+    {
+      "id": 11,
+      "key": "module:snippets.loop",
+      "type": "module",
+      "label": "snippets.loop",
+      "metadata": {}
+    },
+    {
+      "id": 12,
+      "key": "func:snippets.loop.lambda_array",
+      "type": "function",
+      "label": "lambda_array",
+      "metadata": {
+        "file": "snippets/loop.py",
+        "line": 7,
+        "args": [],
+        "has_mutable_default": false
+      }
+    },
+    {
+      "id": 13,
+      "key": "func_ref:push",
+      "type": "function_ref",
+      "label": "push",
+      "metadata": {}
+    },
+    {
+      "id": 14,
+      "key": "module:snippets",
+      "type": "module",
+      "label": "snippets",
+      "metadata": {}
+    },
+    {
+      "id": 15,
+      "key": "module:foobar",
+      "type": "module",
+      "label": "foobar",
+      "metadata": {}
+    }
+  ],
+  "edges": [
+    {
+      "source": 0,
+      "target": 1,
+      "edge_type": "EXTRACTED",
+      "label": "defines_module",
+      "confidence": 1.0,
+      "source_file": "main.py",
+      "line": null
+    },
+    {
+      "source": 2,
+      "target": 3,
+      "edge_type": "EXTRACTED",
+      "label": "defines_module",
+      "confidence": 1.0,
+      "source_file": "snippets/__init__.py",
+      "line": null
+    },
+    {
+      "source": 4,
+      "target": 5,
+      "edge_type": "EXTRACTED",
+      "label": "defines_module",
+      "confidence": 1.0,
+      "source_file": "snippets/foobar.py",
+      "line": null
+    },
+    {
+      "source": 4,
+      "target": 6,
+      "edge_type": "EXTRACTED",
+      "label": "defines_function",
+      "confidence": 1.0,
+      "source_file": "snippets/foobar.py",
+      "line": 8
+    },
+    {
+      "source": 6,
+      "target": 7,
+      "edge_type": "INFERRED",
+      "label": "calls",
+      "confidence": 0.7,
+      "source_file": "snippets/foobar.py",
+      "line": 8
+    },
+    {
+      "source": 8,
+      "target": 9,
+      "edge_type": "EXTRACTED",
+      "label": "defines_module",
+      "confidence": 1.0,
+      "source_file": "snippets/io.py",
+      "line": null
+    },
+    {
+      "source": 10,
+      "target": 11,
+      "edge_type": "EXTRACTED",
+      "label": "defines_module",
+      "confidence": 1.0,
+      "source_file": "snippets/loop.py",
+      "line": null
+    },
+    {
+      "source": 10,
+      "target": 12,
+      "edge_type": "EXTRACTED",
+      "label": "defines_function",
+      "confidence": 1.0,
+      "source_file": "snippets/loop.py",
+      "line": 7
+    },
+    {
+      "source": 12,
+      "target": 13,
+      "edge_type": "INFERRED",
+      "label": "calls",
+      "confidence": 0.7,
+      "source_file": "snippets/loop.py",
+      "line": 7
+    },
+    {
+      "source": 0,
+      "target": 14,
+      "edge_type": "INFERRED",
+      "label": "imports_lambda_array",
+      "confidence": 0.6,
+      "source_file": "main.py",
+      "line": 3
+    },
+    {
+      "source": 0,
+      "target": 14,
+      "edge_type": "EXTRACTED",
+      "label": "imports_read_file",
+      "confidence": 1.0,
+      "source_file": "main.py",
+      "line": 3
+    },
+    {
+      "source": 0,
+      "target": 14,
+      "edge_type": "EXTRACTED",
+      "label": "imports_calculate_unpaid_loans",
+      "confidence": 1.0,
+      "source_file": "main.py",
+      "line": 3
+    },
+    {
+      "source": 0,
+      "target": 14,
+      "edge_type": "EXTRACTED",
+      "label": "imports_calculate_paid_loans",
+      "confidence": 1.0,
+      "source_file": "main.py",
+      "line": 3
+    },
+    {
+      "source": 0,
+      "target": 14,
+      "edge_type": "EXTRACTED",
+      "label": "imports_average_paid_loans",
+      "confidence": 1.0,
+      "source_file": "main.py",
+      "line": 3
+    },
+    {
+      "source": 0,
+      "target": 14,
+      "edge_type": "EXTRACTED",
+      "label": "imports_foo",
+      "confidence": 1.0,
+      "source_file": "main.py",
+      "line": 3
+    },
+    {
+      "source": 2,
+      "target": 15,
+      "edge_type": "INFERRED",
+      "label": "imports_foo",
+      "confidence": 0.6,
+      "source_file": "snippets/__init__.py",
+      "line": 8
+    }
+  ]
+}

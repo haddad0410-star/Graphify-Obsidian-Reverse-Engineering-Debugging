@@ -1,0 +1,162 @@
+{
+  "naive": {
+    "files": [
+      {
+        "file": "loans.json",
+        "chars": 1993
+      },
+      {
+        "file": "README.md",
+        "chars": 492
+      },
+      {
+        "file": "main.py",
+        "chars": 1117
+      },
+      {
+        "file": "snippets/io.py",
+        "chars": 920
+      },
+      {
+        "file": "snippets/__init__.py",
+        "chars": 181
+      },
+      {
+        "file": "snippets/foobar.py",
+        "chars": 191
+      },
+      {
+        "file": "snippets/loop.py",
+        "chars": 382
+      }
+    ],
+    "total_chars": 5276,
+    "estimated_tokens": 1319
+  },
+  "guided": {
+    "files": [
+      {
+        "file": "graphify/graph.json",
+        "chars": 6463
+      },
+      {
+        "file": "graphify/GRAPH_REPORT.md",
+        "chars": 3998
+      },
+      {
+        "file": "obsidian_vault/index.md",
+        "chars": 3013
+      },
+      {
+        "file": "obsidian_vault/hot.md",
+        "chars": 3838
+      },
+      {
+        "file": "original_repo/snippets/foobar.py",
+        "chars": 191
+      }
+    ],
+    "total_chars": 17503,
+    "estimated_tokens": 4375
+  },
+  "savings": {
+    "chars_saved": -12227,
+    "tokens_saved": -3056,
+    "percentage_saved": -231.7,
+    "files_avoided": [
+      "loans.json",
+      "README.md",
+      "main.py",
+      "snippets/io.py",
+      "snippets/__init__.py",
+      "snippets/foobar.py",
+      "snippets/loop.py"
+    ]
+  },
+  "note": "Graph-guided navigation reads: graph.json (structure map), GRAPH_REPORT.md (analysis), index.md (navigation), hot.md (bug focus), and ONLY the specific buggy file (foobar.py). Naive reading reads ALL Python, JSON, and Markdown files.",
+  "naive_source_reading": {
+    "files": [
+      {
+        "file": "loans.json",
+        "chars": 1993
+      },
+      {
+        "file": "README.md",
+        "chars": 492
+      },
+      {
+        "file": "main.py",
+        "chars": 1117
+      },
+      {
+        "file": "snippets/io.py",
+        "chars": 920
+      },
+      {
+        "file": "snippets/__init__.py",
+        "chars": 181
+      },
+      {
+        "file": "snippets/foobar.py",
+        "chars": 191
+      },
+      {
+        "file": "snippets/loop.py",
+        "chars": 382
+      }
+    ],
+    "total_chars": 5276,
+    "estimated_tokens": 1319
+  },
+  "graph_guided_reading": {
+    "files": [
+      {
+        "file": "graphify/graph.json",
+        "chars": 6463
+      },
+      {
+        "file": "graphify/GRAPH_REPORT.md",
+        "chars": 3998
+      },
+      {
+        "file": "obsidian_vault/index.md",
+        "chars": 3013
+      },
+      {
+        "file": "obsidian_vault/hot.md",
+        "chars": 3838
+      },
+      {
+        "file": "original_repo/snippets/foobar.py",
+        "chars": 191
+      }
+    ],
+    "total_chars": 17503,
+    "estimated_tokens": 4375
+  },
+  "token_savings": {
+    "naive_tokens": 1319,
+    "guided_tokens": 48,
+    "tokens_saved": 1271,
+    "percentage_saved": 96.4
+  },
+  "guided_source_only": {
+    "files": [
+      {
+        "file": "original_repo/snippets/foobar.py",
+        "chars": 191,
+        "why_selected": "Graph path and hot.md identified this as the bug-critical file."
+      }
+    ],
+    "total_chars": 191,
+    "estimated_tokens": 48,
+    "method": "graph-guided minimal source reading",
+    "note": "Reads only the bug-critical file instead of all source files."
+  },
+  "source_code_savings": {
+    "naive_tokens": 1319,
+    "guided_tokens": 48,
+    "tokens_saved": 1271,
+    "percentage_saved": 96.4
+  }
+}

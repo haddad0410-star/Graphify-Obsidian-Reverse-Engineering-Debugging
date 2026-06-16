@@ -1,0 +1,17 @@
+# AI2 HW04 — EX04 Dependencies
+# Install with: pip3 install -r requirements.txt
+
+# Core graph analysis
+networkx>=3.0
+
+# Visualization
+matplotlib>=3.6
+
+# Testing
+pytest>=7.0
+
+# PDF reading (used to read assignment materials)
+pdfminer.six>=20221105
+
+# Standard library modules used (no install needed):
+# ast, json, os, sys, importlib, pathlib, textwrap, re

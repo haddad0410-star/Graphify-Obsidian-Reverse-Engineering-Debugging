@@ -1,0 +1,74 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.11.0, pytest-9.0.3, pluggy-1.6.0 -- /Library/Frameworks/Python.framework/Versions/3.11/bin/python3
+cachedir: .pytest_cache
+rootdir: /Users/edwardhaddad/Downloads/AI2_HW4_Graphify_Obsidian
+collecting ... collected 4 items
+
+tests/test_reproduction.py::TestMutableDefaultArgBug::test_foo_first_call_returns_single_baz PASSED [ 25%]
+tests/test_reproduction.py::TestMutableDefaultArgBug::test_foo_second_call_still_returns_single_baz FAILED [ 50%]
+tests/test_reproduction.py::TestMutableDefaultArgBug::test_foo_called_multiple_times_always_returns_single_baz FAILED [ 75%]
+tests/test_reproduction.py::TestMutableDefaultArgBug::test_foo_with_explicit_arg_is_not_affected PASSED [100%]
+
+=================================== FAILURES ===================================
+____ TestMutableDefaultArgBug.test_foo_second_call_still_returns_single_baz ____
+
+self = <test_reproduction.TestMutableDefaultArgBug object at 0x1035ea1d0>
+
+    def test_foo_second_call_still_returns_single_baz(self):
+        """
+        Second call to foo() should return ['baz'].
+        THIS TEST FAILS with the buggy code because the mutable default
+        accumulates: foo() returns ['baz', 'baz'] on the second call.
+        """
+        foo = get_fresh_foo()
+        foo()  # First call — contaminates the shared default list
+        result = foo()  # Second call — gets accumulated list
+>       assert result == ["baz"], (
+            f"Expected ['baz'] on second call but got {result}. "
+            "This is the mutable default argument bug: "
+            "the list default is shared across all calls."
+        )
+E       AssertionError: Expected ['baz'] on second call but got ['baz', 'baz']. This is the mutable default argument bug: the list default is shared across all calls.
+E       assert ['baz', 'baz'] == ['baz']
+E         
+E         Left contains one more item: 'baz'
+E         
+E         Full diff:
+E           [
+E               'baz',
+E         +     'baz',
+E           ]
+
+tests/test_reproduction.py:47: AssertionError
+_ TestMutableDefaultArgBug.test_foo_called_multiple_times_always_returns_single_baz _
+
+self = <test_reproduction.TestMutableDefaultArgBug object at 0x1035ea6d0>
+
+    def test_foo_called_multiple_times_always_returns_single_baz(self):
+        """
+        Three successive calls should each return ['baz'].
+        THIS TEST FAILS with the buggy code.
+        """
+        foo = get_fresh_foo()
+        for call_num in range(1, 4):
+            result = foo()
+>           assert result == ["baz"], (
+                f"Call #{call_num}: Expected ['baz'] but got {result}. "
+                f"Mutable default accumulates across calls."
+            )
+E           AssertionError: Call #2: Expected ['baz'] but got ['baz', 'baz']. Mutable default accumulates across calls.
+E           assert ['baz', 'baz'] == ['baz']
+E             
+E             Left contains one more item: 'baz'
+E             
+E             Full diff:
+E               [
+E                   'baz',
+E             +     'baz',
+E               ]
+
+tests/test_reproduction.py:61: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_reproduction.py::TestMutableDefaultArgBug::test_foo_second_call_still_returns_single_baz
+FAILED tests/test_reproduction.py::TestMutableDefaultArgBug::test_foo_called_multiple_times_always_returns_single_baz
+========================= 2 failed, 2 passed in 0.02s ==========================
